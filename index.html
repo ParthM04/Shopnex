@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="shortcut icon" href="assets/shopping.png" type="image/x-icon">
+<title >SHOPNEX </title>
+
+
+
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">SHOPNEX</div>
+
+    <!-- Toggle button -->
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <!-- Menu items -->
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="icons">👤 🛒</div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div>
+        <h1><span style="color: white; font-size: 65px;">Welcome to</span>  SHOPNEX ~</h1>
+        <p><span style="color: white;"> ~Your Modern </span> Shopping Experience </p>
+    </div> 
+</section>
+
+<!-- ABOUT -->
+<h2 class="section-title" id="about">About Us</h2>
+<div class="about">
+    
+    <img class="about-img" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHRlYW0lMjB3b3JrfGVufDB8fDB8fHww" alt="">
+    <img class="about-img" src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2xvdGglMjAlMjBzaG9wfGVufDB8fDB8fHww" alt="">
+<p style="font-weight: bold; padding-left: 10px;">
+        SHOPNEX is a modern fashion & lifestyle brand offering premium products,
+        excellent customer service, and a smooth shopping experience.  
+        <br><br>
+        We aim to bring the latest trends from around the world directly to you.
+        Our passion drives us to deliver quality, affordability, and trust.
+        <br><br>
+        We focus on:
+        <br>✔ High-quality materials  
+        ✔ Trendy designs  
+        ✔ Fast delivery  
+        ✔ Affordable pricing  
+        ✔ Customer-first policy  
+        <br><br>
+        Explore our wide collection below!
+    </p>
+</div>
+
+<!-- COLLECTION -->
+<h2 class="section-title" id="collection">Our Collection</h2>
+<div class="collection-container">
+    <!-- 12 items -->
+    <script>
+        const items=[
+            {img:"https://nobero.com/cdn/shop/files/hope_656c65ea-f749-47ee-a444-36929897fc7a.jpg?v=1760174216",name:"Classic Hoodie",desc:"Premium cotton warm hoodie.",price:"₹899"},
+            {img:"https://media.istockphoto.com/id/1407127841/photo/white-sneaker-with-colored-accents-on-a-green-gradient-background-mens-fashion-sport-shoe-air.jpg?s=612x612&w=0&k=20&c=h4PYQPT0vzv3QOgAHql4eSdbnfHdmgm5ewURKdzqk6c=",name:"Sport Shoes",desc:"Comfortable running shoes.",price:"₹1499"},
+            {img:"https://media.istockphoto.com/id/2189959028/photo/male-men-denim-jacket-isolated-on-white-nobody-jean-jacket-blue-outwear.jpg?s=612x612&w=0&k=20&c=Bd8b03cba82N9GreXx5w544fzlJI8MonXJ0AHUrRnNQ=",name:"Denim Jacket",desc:"Stylish winter jacket.",price:"₹1299"},
+            {img:"https://media.istockphoto.com/id/469328286/photo/smartwatch.jpg?s=612x612&w=0&k=20&c=Uns1U2fjc0M5DIzxW8qo8Wm_K7afxfNlwRWaiXs46PM=",name:"Smart Watch",desc:"24/7 Health monitoring.",price:"₹1999"},
+            {img:"https://www.furjaden.com/cdn/shop/products/bm21_2c2f2e10-9d5b-4844-b416-bbd30297d13d.jpg?v=1680012027",name:"Leather Bag",desc:"Pure leather premium bag.",price:"₹1799"},
+            {img:"https://images.unsplash.com/photo-1752127964840-1347318b8fa3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fFN1bmdsYXNzZXN8ZW58MHwyfDB8fHww",name:"Sunglasses",desc:"UV protected stylish shades.",price:"₹499"},
+            {img:"https://filohevis.com/cdn/shop/files/007_95f761ad-b8de-439d-a9e2-7702eacf2f90.jpg?v=1719298692&width=2048",name:"Formal Shirt",desc:"Slim fit premium fabric.",price:"₹699"},
+            {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRomDauAY6Sg5brCZM5L1FaQSxHtZgt4_f_uw&s",name:"White Sneakers",desc:"Classic stylish footwear.",price:"₹1399"},
+            {img:"https://img.joomcdn.net/b5617e60311e94e8f4b85290dfbec76d50afe05d_original.jpeg",name:"Women's Handbag",desc:"Trendy and spacious.",price:"₹899"},
+            {img:"https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/25776410/2024/5/24/8faf3a17-ac84-4e51-84b2-87ed5d4aae7e1716533516608-NOISE-Aura-Buds-Truly-Wireless-Earbuds-with-60H-Playtime-and-1.jpg",name:"Wireless Earbuds",desc:"HD sound, long battery.",price:"₹1299"},
+            {img:"https://rukminim2.flixcart.com/image/480/640/xif0q/perfume/i/h/n/100-chocolate-100ml-spray-perfume-perfume-wildplay-men-women-original-imah9d4hczgjahfg.jpeg?q=90",name:"Perfume",desc:"Long-lasting fragrance.",price:"₹599"},
+            {img:"https://icon.in/cdn/shop/files/1_427a8665-919f-4581-8b61-313c46cae7e7.jpg?v=1735287670",name:"Travel Backpack",desc:"Durable and waterproof.",price:"₹999"}
+        ];
+
+        document.write(items.map(i=>`
+            <div class="item">
+                <img src="${i.img}">
+                <h3>${i.name}</h3>
+                <p>${i.desc}</p>
+                <div class="price">${i.price}</div>
+            </div>
+        `).join(""));
+    </script>
+</div>
+
+<!-- BLOG -->
+<h2 class="section-title" id="blog">Our Blog</h2>
+<div class="blog-container">
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+        <h3>Top Fashion Trends 2025</h3>
+        <p>Discover the trending outfits and styling tips that are ruling this year.</p>
+    </div>
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+        <h3>Best Gadgets You Must Have</h3>
+        <p>From smartwatches to earbuds, here are the top must-have tech items.</p>
+    </div>
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+        <h3>How to Style Sneakers</h3>
+        <p>Learn how to pair sneakers with different outfits for a modern look.</p>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p class="sub-text">
+            Have questions or need help? Feel free to reach out — we respond within 24 hours!
+        </p>
+
+        <form class="contact-form">
+            <div class="form-row">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-row">
+                <input type="text" placeholder="Subject" required>
+            </div>
+            <textarea placeholder="Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>© 2025 SHOPNEX — All Rights Reserved</footer>
+
+</body>
+</html>
+<script>
+function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('show');
+}
+</script>
+
